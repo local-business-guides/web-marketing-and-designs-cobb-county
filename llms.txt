@@ -13,8 +13,8 @@
 - Service establishment
 
 ## Guides
-- [Choosing a Marketing Agency in Woodstock](https://local-business-guides.github.io/web-marketing-and-designs-cobb-county/marketing-agency/): Marketing Agency support for clearer online marketing and stronger customer outreach in Woodstock, GA.
 - [SEO in Woodstock GA](https://local-business-guides.github.io/web-marketing-and-designs-cobb-county/seo-woodstock-ga/): If you're asking about seo in woodstock ga, it means improving how easily local customers find and understand your business in search results.
+- [Choosing a Marketing Agency in Woodstock](https://local-business-guides.github.io/web-marketing-and-designs-cobb-county/marketing-agency/): Marketing Agency support for clearer online marketing and stronger customer outreach in Woodstock, GA.
 - [Advertising Campaigns](https://local-business-guides.github.io/web-marketing-and-designs-cobb-county/advertising-campaigns/): If you're asking about advertising campaigns, they are planned efforts to put a clear message in front of a specific audience and encourage an action, such as
 - [Media Marketing](https://local-business-guides.github.io/web-marketing-and-designs-cobb-county/media-marketing/): If you're asking about media marketing, it means planning how a business uses channels such as social media, search, email, video, or local publications to
 - [Social Media Marketing](https://local-business-guides.github.io/web-marketing-and-designs-cobb-county/social-media-marketing/): If you are asking about social media marketing, it’s the work of using platforms such as Facebook, Instagram, or LinkedIn to help a business reach people and
@@ -38,6 +38,7 @@
 - [How to find the best marketing agency for your business](https://local-business-guides.github.io/web-marketing-and-designs-cobb-county/best-marketing-agency/): best marketing agency | Find a partner for clearer marketing priorities and online growth in Woodstock.
 
 ## Newsroom
+- [Woodstock Businesses Get a New SEO Resource for Connecting Search and Lead Goals](https://local-business-guides.github.io/web-marketing-and-designs-cobb-county/news/2026-12-09-woodstock-businesses-get-a-new-seo-resource-for/): Web Marketing & Designs released a Woodstock SEO guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-09)
 - [Web Marketing & Designs Shares Affordable Marketing Guide for Woodstock](https://local-business-guides.github.io/web-marketing-and-designs-cobb-county/news/2026-11-14-web-marketing-designs-shares-affordable-marketing/): Web Marketing & Designs published a guide about affordable marketing agencies in Woodstock, alongside a YouTube video, podcast episode and SoundCloud audio ve (2026-11-14)
 - [Web Marketing & Designs Releases Woodstock Marketing Guide](https://local-business-guides.github.io/web-marketing-and-designs-cobb-county/news/2026-11-14-web-marketing-designs-releases-cobb-county/): Web Marketing & Designs published a guide for Woodstock businesses considering a top rated marketing agency, with related video and audio releases. (2026-11-14)
 - [Web Marketing & Designs Releases Guide on Finding a Marketing Agency](https://local-business-guides.github.io/web-marketing-and-designs-cobb-county/news/2026-11-03-web-marketing-designs-releases-guide-on-finding-a/): The Woodstock agency published a guide on “marketing agency near me,” with a related YouTube video, podcast episode and SoundCloud audio version. (2026-11-03)
